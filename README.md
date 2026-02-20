@@ -1,1 +1,1 @@
-# Ai-based-generator-
+# Ai-based-recipe-generator-
